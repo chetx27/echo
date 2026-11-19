@@ -141,9 +141,7 @@ Smoke (CI, not claims): `configs/smoke.yaml`, `configs/smoke_hypotheses.yaml`.
 ## Scope
 
 **In scope.** Sequential design, Gaussian-process and hypothesis-aware acquisition, synthetic and user-supplied systems, honest multi-seed evaluation.
-
 **Out of scope.** Language models, wet-lab hardware control, a published community benchmark, a claim that ECHO is a better scientist.
-
 A result in this repository is research only if it has a stated question, baselines, seeds, uncertainty, failure cases, and limitations.
 
 ---
