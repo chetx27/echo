@@ -77,10 +77,15 @@ Outputs (per run): `results/<name>/summary.json`, `metrics.csv`, `table.tex`, `r
 ## Method, in one page
 
 1. **Worlds.** Hidden synthetic laws, a Python callable, or a CSV lookup table. Candidates are finite. Noise is seed-paired so two policies querying the same index see the same \(y\).
-2. **Belief.** Exact RBF Gaussian process (misspecified for most worlds). When the world exposes a model class list, a posterior over parametric hypotheses is maintained from Gaussian marginal likelihoods.
-3. **Policies.** Random, greedy, uncertainty, diversity, expected improvement, GP-UCB, Thompson, local information gain, ECHO V0 (global expected knowledge change on a probe set), hypothesis discrimination, falsification, cost wrappers, open-loop ECHO.
-4. **Isolation.** `DecisionState` has no hidden formula, no \(\theta\), no test set. Ground truth is evaluator-only.
-5. **Claims protocol.** Pre-specified question, paired Wilcoxon tests, 95% CIs, seed-level failure files. `summary.json` is the record; prose reports copy it.
+   
+3. **Belief.** Exact RBF Gaussian process (misspecified for most worlds). When the world exposes a model class list, a posterior over parametric hypotheses is maintained from Gaussian marginal likelihoods.
+   
+4. **Policies.** Random, greedy, uncertainty, diversity, expected improvement, GP-UCB, Thompson, local information gain, ECHO V0 (global expected knowledge change on a probe set), hypothesis discrimination, falsification, cost wrappers, open-loop ECHO.
+   
+6. **Isolation.** `DecisionState` has no hidden formula, no \(\theta\), no test set. Ground truth is evaluator-only.
+   
+8. **Claims protocol.** Pre-specified
+   question, paired Wilcoxon tests, 95% CIs, seed-level failure files. `summary.json` is the record; prose reports copy it.
 
 No language model is used at any layer.
 
@@ -162,10 +167,6 @@ There is no paper yet. Cite **software version 0.2.0**. Metadata: [`CITATION.cff
   note      = {Research software. No peer-reviewed publication at this version.}
 }
 ```
-
-**APA**
-
-chethana *ECHO: sequential experiment selection under uncertainty* (Version 0.2.0) [Computer software]. https://github.com/chetx27/echo
 
 ## License
 
